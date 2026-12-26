@@ -8,7 +8,7 @@ I am an entry-level security researcher. I study penetration testing and explain
 
 ## Background
 
-- **Certifications:** CEH, eJPT, CRTA
+- **Certifications:** eJPT, CRTA
 - **TryHackMe:** top 2%, 40+ machines rooted
 - **Hack The Box:** just started
 
